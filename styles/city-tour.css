@@ -1,0 +1,326 @@
+/* INTRODUCTION WITH BACKGROUND IMAGE */
+
+.tour-intro {
+    background:
+        linear-gradient(rgba(15, 35, 45, 0.55),
+                        rgba(15, 35, 45, 0.55)),
+        url("https://upload.wikimedia.org/wikipedia/commons/f/f7/Birmingham_skyline_citycenter.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 40px 5%;
+}
+
+/* INTRODUCTION HEADING */
+
+.tour-intro h2 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+/* INTRODUCTION PARAGRAPH */
+
+.tour-intro p {
+    color: white;
+    max-width: 800px;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* OTHER SECTION HEADINGS */
+
+.itinerary h2,
+.tour-highlights h2,
+.travel-tips h2 {
+    color: #176b70;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+/* SECTION DESCRIPTION */
+
+.section-description {
+    font-size: 14px;
+    color: #263d52;
+    max-width: 850px;
+    margin: 0 auto 18px;
+    line-height: 1.6;
+}
+
+/* ONE DAY ITINERARY */
+.itinerary {
+    background: #eaf1fa;
+    padding: 30px 5%;
+    text-align: center;
+}
+
+.itinerary-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.itinerary-card {
+    background: white;
+    padding: 18px;
+    border-radius: 10px;
+    text-align: left;
+    box-shadow: 0 2px 7px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.itinerary-card:hover {
+    transform: translateY(-4px);
+}
+
+.time {
+    color: #d46f50;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.itinerary-card h3 {
+    color: #172b3a;
+    font-size: 17px;
+    margin: 8px 0;
+}
+
+.itinerary-card p {
+    font-size: 13px;
+    color: #444;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+.location {
+    color: #176b70;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* TOUR HIGHLIGHTS */
+.tour-highlights {
+    background: white;
+    text-align: center;
+    padding: 30px 5%;
+}
+
+.highlights-container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.highlight-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+    padding-bottom: 15px;
+    transition: transform 0.3s;
+}
+
+.highlight-card:hover {
+    transform: translateY(-4px);
+}
+
+.highlight-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display: block;
+}
+
+.highlight-card h3 {
+    color: #176b70;
+    font-size: 16px;
+    margin: 12px 5px 6px;
+}
+
+.highlight-card p {
+    color: #444;
+    font-size: 12px;
+    margin: 6px;
+    line-height: 1.5;
+    min-height: 36px;
+}
+
+.tour-button {
+    display: inline-block;
+    background: #ff784e;
+    color: white;
+    text-decoration: none;
+    padding: 9px 18px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.tour-button:hover {
+    background: #d95730;
+}
+
+/* Helpful TRAVEL TIPS */
+.travel-tips {
+    background: #287e82;
+    padding: 30px 5%;
+}
+
+.travel-tips h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.tips-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.tip-card {
+    background: white;
+    border-radius: 10px;
+    padding: 18px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-align: left;
+}
+
+.tip-icon {
+    font-size: 30px;
+    flex-shrink: 0;
+}
+
+.tip-card h3 {
+    color: #ff784e;
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+
+.tip-card p {
+    color: #333;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* FOOTER */
+.tour-footer {
+    background: #173b46;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 12px;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+    .itinerary-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .highlights-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .tips-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .tour-intro h2,
+    .itinerary h2,
+    .tour-highlights h2,
+    .travel-tips h2 {
+        font-size: 20px;
+    }
+
+    .itinerary-container,
+    .highlights-container,
+    .tips-container {
+        grid-template-columns: 1fr;
+    }
+
+    .highlight-card img {
+        height: 180px;
+    }
+}
+
+/* Keep travel tips side by side */
+.travel-tips .tips-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.travel-tips a.tip-card {
+    width: 100%;
+    min-height: 130px;
+    box-sizing: border-box;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-align: left;
+    text-decoration: none;
+    color: inherit;
+}
+
+
+
+
+
+
+
+
+
+
+/* Make all three travel tips cards equal in size */
+.travel-tips .tips-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    align-items: stretch;
+}
+
+.travel-tips .tip-card {
+    width: 100%;
+    min-height: 130px;
+    box-sizing: border-box;
+    padding: 2px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+/*Street view edit*/
+
+.street-view-section {
+    background: #eaf4f5;
+    padding: 35px 0;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.street-view-section iframe {
+    display: block;
+    width: 100%;
+    height: 500px;
+    border: none;
+    border-radius: 0;
+}

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Birmingham City Tour</title>
+
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/mobile.css">
+    <link rel="stylesheet" href="styles/tablet.css">
+</head>
+
+<body>
+
+ <!-- Header -->
+ <header>
+    <h2 class="logo">Birmingham Explorer</h2>
+
+    <nav id="navbar">
+        <a href="Home.">HOME</a>
+        <a href="Places.html">PLACES TO VISIT</a>
+        <a href="City Tour.html">CITY TOUR</a>
+        <a href="favourites.html">FAVOURITES</a>
+        <a href="Contact us.html">CONTACT US</a>
+        <a href="About us.html">ABOUT US</a>
+    </nav>
+
+    <button id="menuBtn">☰</button>
+</header>
+
+<!-- Welcome Section -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+        <h1>Discover Birmingham</h1>
+
+        <p>
+            Explore the heart of Birmingham and discover
+            its famous landmarks, beautiful canals,
+            shopping destinations and culture.
+        </p>
+
+        <a href="#places" class="button">
+            Explore Birmingham
+        </a>
+    </div>
+
+</section>
+<!-- Attractions -->
+<section class="places" id="places">
+
+    <h2>Popular Places to Visit</h2>
+
+    <div class="card-container">
+
+        <!-- Attraction 1 -->
+        <div class="card">
+
+            <img src="https://entiretydmsmedia.newmindmedia.com/wsimgs/0BC8BBBACFB16ED8D2623AE3714E8A103EDEAF3B.jpg"
+            alt="City buildings">
+            <h3>Victoria Square</h3>
+            
+            <p>
+                Visit Birmingham's famous city square
+                and admire its impressive architecture
+                and historic buildings.
+
+            </p>
+
+            <button class="favourite-btn" data-attravtion="Victoria Square">
+                ♡ Add to Favourites
+                <a href="https://www.brindleyplace.com/" class="button" target="_blank">VIEW</a>
+
+
+        </div>
+
+        <!-- Attraction 2 -->
+        <div class="card">
+
+            <img src="https://cdn.sanity.io/images/nxpteyfv/goguides/0b031996b22450b746a93260da6d0ed5ba14348d-1600x1066.jpg?fp-x=0.5&fp-y=0.5&w=1360&q=75&fit=max&auto=format"
+                 alt="Canal and waterfront">
+
+            <h3>Brindleyplace</h3>
+            <button class="favourite-btn" data-attravtion="Brindley place">
+                ♡ Add to Favourites
+            </button>
+
+            <p>
+                Enjoy a relaxing walk beside Birmingham's
+                canals and discover restaurants,
+                cafés and beautiful waterfront views.
+            </p>
+
+        </div>
+
+        <!-- Attraction 3 -->
+        <div class="card">
+
+            <img src="https://www.a1retailmagazine.com/wp-content/uploads/2024/02/Bullring-Birmingham-4-min.jpg"
+                 alt="Shopping centre">
+
+            <h3>Bullring Shopping Centre</h3>
+            <button class="favourite-btn" data-attravtion="Bullring Shopping Centre">
+                ♡ Add to Favourites
+
+            </button>
+
+            <p>
+                Explore one of Birmingham's best-known
+                shopping destinations, with popular
+                shops and places to eat.
+            </p>
+
+        </div>
+
+        <!-- Attraction 4 -->
+        <div class="card">
+
+            <img src="https://i.guim.co.uk/img/static/sys-images/Guardian/Pix/pictures/2015/1/28/1422466559856/Stop-to-feed-the-ducks-in-012.jpg?width=465&dpr=1&s=none&crop=none"
+                 alt="Green park">
+
+            <h3>Cannon Hill Park</h3>
+            <button class="favourite-btn" data-attravtion="Cannon Hill Park">
+                ♡ Add to Favourites
+            </button>
+
+            <p>
+                Take a break from the busy city
+                and enjoy green spaces, walking paths
+                and peaceful surroundings.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- City Tour -->
+<section class="tour" id="tour">
+
+    <h2>Plan Your Birmingham Tour</h2>
+
+    <p>
+        Start your day in the city centre, visit
+        Birmingham's famous shopping areas, enjoy
+        lunch beside the canals and finish your
+        afternoon exploring Digbeth.
+    </p>
+
+    <div class="tour-list">
+
+        <div>
+            <h3>10:00 AM</h3>
+            <p>Visit Victoria Square</p>
+        </div>
+
+        <div>
+            <h3>12:00 PM</h3>
+            <p>Explore the Bullring</p>
+        </div>
+
+        <div>
+            <h3>2:00 PM</h3>
+            <p>Walk around Brindleyplace</p>
+        </div>
+
+        <div>
+            <h3>4:00 PM</h3>
+            <p>Discover Digbeth</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Favourites Section -->
+
+<section class="favourites" id="favourites">
+
+    <h2>My Favourite Attractions</h2>
+
+    <p>
+        You have saved
+        <span id="favourite-count">0</span>
+        attractions.
+    </p>
+
+    <div id="favourite-list">
+
+        <p>No favourite attractions saved yet.</p>
+
+    </div>
+
+</section>
+
+
+<!-- Contact Section -->
+
+<section class="contact" id="contact">
+
+    <h2>Contact Us</h2>
+
+    <p>
+        Have questions about visiting Birmingham?
+        Get in touch with us.
+    </p>
+
+    <form>
+
+        <label for="name">Your Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="email">Your Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="message">Your Message</label>
+        <textarea id="message" rows="5" placeholder="Write your message here" required></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+</section>
+
+
+<!-- Footer -->
+<footer id="contact">
+
+    <h3>Brum Explorer</h3>
+
+    <p>
+        Your guide to exploring Birmingham.
+    </p>
+
+    <p class="copyright">
+        Copyright & copy; 2026 Birmingham City Tour
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
